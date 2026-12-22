@@ -305,7 +305,7 @@ pygit2==1.14.1
     # via gftools
 pygithub==2.4.0
     # via gftools
-pygments==2.18.0
+pygments==2.20.0
     # via rich
 pyjwt[crypto]==2.9.0
     # via pygithub
