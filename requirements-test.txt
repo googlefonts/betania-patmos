@@ -57,7 +57,7 @@ certifi==2024.8.30
     # via
     #   requests
     #   selenium
-cffi==1.17.1
+cffi==2.1.1
     # via
     #   cmarkgfm
     #   cryptography
@@ -300,7 +300,7 @@ pygments==2.18.0
     # via rich
 pyjwt[crypto]==2.9.0
     # via pygithub
-pynacl==1.5.0
+pynacl==1.6.2
     # via pygithub
 pyparsing==3.2.0
     # via vttlib
